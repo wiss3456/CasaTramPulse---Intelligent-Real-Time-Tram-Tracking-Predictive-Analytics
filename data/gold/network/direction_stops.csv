@@ -1,0 +1,215 @@
+﻿line_id,osm_relation_id,direction,direction_sequence,station_ref_id,html_sequence,html_station_name,osm_node_id,osm_station_name,member_role,latitude,longitude,link_status,osm_representation_note
+T3,18086821,forward,0,T3-S001,1,Gare Casa-Port,10127198115,Casa Port,stop,33.5982405,-7.6119625,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,1,T3-S002,2,Mohammed Smiha,10127222017,Mohamed Smiha,stop,33.5931626,-7.6087343,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,2,T3-S003,3,Place de la Victoire,10127222019,Place de la Victoire,stop,33.5883235,-7.6085791,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,3,T3-S004,4,Mohammed Zerktouni,10127222020,Zerktouni,stop,33.5849179,-7.6059461,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,4,T3-S005,5,Habous,10127222022,Habous,stop,33.5789697,-7.6007293,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,5,T3-S006,6,Garage Allal,10127222024,Garage Allal,stop,33.576005,-7.5991351,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,6,T3-S007,7,Derb Tolba,10127222026,Derb Tolba,stop,33.5712092,-7.5968214,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,7,T3-S008,8,Derb Chorfa,10127222030,Derb Chorfa,stop,33.5664626,-7.595604,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,8,T3-S009,9,Abou Chouaïb Doukkali,10127222029,Abou Chouaib Doukkali,stop,33.5617726,-7.5947817,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,9,T3-S010,10,Afriquia,10127222033,Ifriquia,stop,33.5549617,-7.5926595,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,10,T3-S011,11,Dar Attouzani,10127222035,Dar Touzani,stop,33.5489054,-7.5865628,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,11,T3-S012,12,Boulevard Mohammed VI,12212880493,Mohammed VI,stop,33.5435379,-7.5808093,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,12,T3-S013,13,6 Novembre,11050720829,6 Novembre 1975,stop,33.5464155,-7.5759409,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,13,T3-S014,14,Abdessalam Ennaciri,11050720827,Abdessalam Ennaciri,stop,33.5483742,-7.572616,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,14,T3-S015,15,Jardin Alesco,10127222051,Jardin Alesco,stop,33.5506976,-7.5687777,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,15,T3-S016,16,Hay Lalla Meriem,10127222049,Lalla Meriem,stop,33.5570152,-7.5583917,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,16,,,,10127222040,El Allam-El Harti,stop,33.5604195,-7.5526822,STRONG_CANDIDATE,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,17,T3-S018,18,Abdelkader Essahraoui,10127222042,Essahraoui,stop,33.5558468,-7.5476375,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,18,T3-S019,19,10 Mars,10127222044,Avenue du 10 Mars 1982,stop,33.5518863,-7.5508633,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086821,forward,19,T3-S020,20,Hay Al Wahda,10127222047,Hay El Wahda,stop,33.5447331,-7.548918,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,0,T3-S020,20,Hay Al Wahda,10127222046,Hay El Wahda,stop,33.544696,-7.5488921,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,1,T3-S019,19,10 Mars,10127222045,Avenue du 10 Mars 1982,stop,33.5518872,-7.5507975,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,2,T3-S018,18,Abdelkader Essahraoui,10127222043,Essahraoui,stop,33.5558494,-7.5475784,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,3,,,,10127222041,El Allam-El Harti,stop,33.5604331,-7.5527202,STRONG_CANDIDATE,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,4,T3-S016,16,Hay Lalla Meriem,10127222048,Lalla Meriem,stop,33.5570446,-7.5584269,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,5,T3-S015,15,Jardin Alesco,10127222050,Jardin Alesco,stop,33.5507114,-7.5688198,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,6,T3-S014,14,Abdessalam Ennaciri,11050720828,Abdessalam Ennaciri,stop,33.5484005,-7.5726649,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,7,T3-S013,13,6 Novembre,11050720830,6 Novembre 1975,stop,33.5464144,-7.5760274,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,8,T3-S012,12,Boulevard Mohammed VI,10127222037,Mohammed VI,stop,33.5435771,-7.5808243,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,9,T3-S011,11,Dar Attouzani,10127222034,Dar Touzani,stop,33.5489272,-7.5864876,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,10,T3-S010,10,Afriquia,10127222032,Ifriquia,stop,33.5549753,-7.5925944,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,11,T3-S009,9,Abou Chouaïb Doukkali,10127222028,Abou Chouaib Doukkali,stop,33.5617773,-7.5947489,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,12,T3-S008,8,Derb Chorfa,10127222031,Derb Chorfa,stop,33.5665246,-7.5955665,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,13,T3-S007,7,Derb Tolba,10127222027,Derb Tolba,stop,33.5712144,-7.596787,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,14,T3-S006,6,Garage Allal,10127222025,Garage Allal,stop,33.5760573,-7.5991211,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,15,T3-S005,5,Habous,10127222023,Habous,stop,33.5789517,-7.6006907,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,16,T3-S004,4,Mohammed Zerktouni,10127222021,Zerktouni,stop,33.5849681,-7.605927,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,17,T3-S003,3,Place de la Victoire,10127222018,Place de la Victoire,stop,33.5883375,-7.6085431,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,18,T3-S002,2,Mohammed Smiha,10127198116,Mohamed Smiha,stop,33.5931834,-7.6087036,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T3,18086822,reverse,19,T3-S001,1,Gare Casa-Port,10127198114,Casa Port,stop,33.5982808,-7.6119462,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,0,T4-S019,19,Mohammed Erradi,10963477190,Mohammed Erradi,stop,33.5692574,-7.5182281,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,1,,,,10963477189,Attacharouk,stop,33.5708191,-7.524116,UNRESOLVED_OSM_ONLY,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,2,T4-S017,17,Moulay Rachid,10963477186,Moulay Rachid,stop,33.5715192,-7.5312834,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,3,T4-S016,16,Mohammed Joudar,10963462858,Mohamed Joudar,stop,33.5684312,-7.536277,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,4,T4-S015,15,Faculté Ben M'Sick,10963477185,Faculté de Ben M'Sick,stop,33.5660893,-7.5430586,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,5,T4-S014,14,Hay El Falah,10963477183,Hay El Falah,stop,33.5632476,-7.5479826,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,6,T4-S012,12,Mohammed Bouziane,10963477181,Mohamed Bouziane,stop,33.5639126,-7.5545394,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,7,T4-S011,11,Hay Assalama,10963477179,Hay Salama,stop,33.5680341,-7.558675,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,8,T4-S010,10,Boulevard du Nil,10963477177,Nil,stop,33.5665649,-7.5647922,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,9,T4-S009,9,Jardin Chtaïba,10963477175,Jardin Chtaiba,stop,33.5653367,-7.5709283,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,10,T4-S008,8,Hay Tissir,10963477173,Hay Tissir,stop,33.5724498,-7.58058,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,11,T4-S007,7,Gare Ouled Ziane,10963477171,Gare Routière Ouled Ziane,stop,33.5761382,-7.5858602,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,12,T4-S006,6,Aïn Borja,10963477169,Aïn Borja,stop,33.5803751,-7.5918549,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,13,T4-S005,5,Ifni,10963477167,Ifni,stop,33.5848047,-7.5981295,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,14,T4-S004,4,La Gironde,10963477165,La Gironde,stop,33.5877884,-7.6011649,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,15,T4-S003,3,Jaber Ibn Hayane,12212952905,Jabar Ibn Hayane,stop,33.5888244,-7.60771,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,16,T4-S002,2,Mers Sultan,12212952904,Mers Sultan,stop,33.587872,-7.6171071,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086823,reverse,17,T4-S001,1,Parc de la Ligue Arabe,12212952901,Parc de la Ligue Arabe,stop,33.5881461,-7.6220418,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,0,T4-S001,1,Parc de la Ligue Arabe,12212952902,Parc de la Ligue Arabe,stop,33.5880757,-7.6220684,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,1,T4-S002,2,Mers Sultan,12212952903,Mers Sultan,stop,33.587842,-7.6170665,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,2,T4-S003,3,Jaber Ibn Hayane,12212952906,Jabar Ibn Hayane,stop,33.588768,-7.6077396,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,3,T4-S004,4,La Gironde,10963477164,La Gironde,stop,33.5877705,-7.6012121,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,4,T4-S005,5,Ifni,10963477166,Ifni,stop,33.5847669,-7.5981333,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,5,T4-S006,6,Aïn Borja,10963477168,Aïn Borja,stop,33.5803669,-7.5919089,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,6,T4-S007,7,Gare Ouled Ziane,10963477170,Gare Routière Ouled Ziane,stop,33.5761014,-7.5858925,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,7,T4-S008,8,Hay Tissir,10963477172,Hay Tissir,stop,33.572404,-7.5805767,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,8,T4-S009,9,Jardin Chtaïba,10963477174,Jardin Chtaiba,stop,33.5653058,-7.5709571,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,9,T4-S010,10,Boulevard du Nil,10963477176,Nil,stop,33.5665552,-7.564823,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,10,T4-S011,11,Hay Assalama,10963477178,Hay Salama,stop,33.5680572,-7.5587672,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,11,T4-S012,12,Mohammed Bouziane,10963477180,Mohamed Bouziane,stop,33.5638795,-7.5545659,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,12,T4-S014,14,Hay El Falah,10963477182,Hay El Falah,stop,33.5632396,-7.5479507,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,13,T4-S015,15,Faculté Ben M'Sick,10963477184,Faculté de Ben M'Sick,stop,33.5660792,-7.5430075,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,14,T4-S016,16,Mohammed Joudar,10963462857,Mohamed Joudar,stop,33.5684014,-7.5362432,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,15,T4-S017,17,Moulay Rachid,10963477187,Moulay Rachid,stop,33.5714922,-7.5312582,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,16,,,,10963477188,Attacharouk,stop,33.5707943,-7.5241872,UNRESOLVED_OSM_ONLY,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T4,18086824,forward,17,T4-S019,19,Mohammed Erradi,10963477191,Mohammed Erradi,stop,33.5692153,-7.5182031,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,0,T1-S036,36,Sidi Moumen,2248652103,Sidi Moumen Terminus,stop,33.5869734,-7.5015474,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,1,T1-S035,35,Nassim,2235605654,Ennassim,stop,33.5848658,-7.5047309,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,2,T1-S034,34,Mohammed Zefzaf,2235605622,Mohamed Zefzaf,stop,33.5823627,-7.5086783,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,3,,,,2235605682,Centre de Maintenance,stop,33.5795318,-7.5131257,UNRESOLVED_OSM_ONLY,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,4,T1-S033,33,Hôpital Sidi Moumen,2235605643,Hôpital Sidi Moumen,stop,33.5765838,-7.5177446,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,5,T1-S032,32,Attacharouk,4591435479,Attacharouk,stop,33.5740946,-7.5243174,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,6,T1-S031,31,Okba Ibnou Nafia,2238332342,Okba Ibn Nafii,stop,33.5729113,-7.532559,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,7,T1-S030,30,Forces Auxiliaires,2235605803,Forces Auxilliaires,stop,33.5747292,-7.5394513,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,8,T1-S029,29,Hay Raja,2235605454,Hay Raja,stop,33.5766816,-7.5484674,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,9,T1-S028,28,Ibn Tachfine,2238332260,Ibn Tachfine,stop,33.5808406,-7.5633887,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,10,T1-S027,27,Hay Mohammadi,2235605663,Hay Mohammadi,stop,33.5856343,-7.5667291,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,11,T1-S026,26,Achouhada,2238332146,Chouhada,stop,33.5885437,-7.5676945,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,12,T1-S025,25,Ali Yata,2235605394,Ali Yata علي يعتة,stop,33.5914733,-7.5699572,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,13,T1-S024,24,Grande Ceinture,2235605719,Grande Ceinture,stop,33.5904069,-7.5737654,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,14,T1-S023,23,Anciens Abattoirs,2235605431,Anciens Abattoirs,stop,33.5909906,-7.578581,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,15,T1-S022,22,Bahmad,2235605483,Boulevard Bahmad,stop,33.5948302,-7.5864897,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,16,T1-S021,21,Gare de Casa-Voyageurs,2235605694,Casa Voyageurs,stop,33.5903581,-7.5919484,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,17,T1-S020,20,Place Al Yassir,2238332391,Place Al Yassir,stop,33.5929314,-7.5969126,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,18,T1-S019,19,La Résistance,2235605718,La Résistance,stop,33.5934792,-7.6031545,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,19,T1-S018,18,Mohammed Diouri,2238332263,Mohamed Diouri,stop,33.5937216,-7.6077746,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,20,T1-S017,17,Marché Central,2235605616,Marche Central,stop,33.5946005,-7.6126113,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,21,T1-S016,16,Place des Nations-Unies,2235605755,Place des Nations Unies,stop,33.595121,-7.6181166,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,22,T1-S015,15,Place Mohammed V,2238405601,Place Mohammed V,stop,33.5896378,-7.6200092,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,23,T1-S014,14,Avenue Hassan II,2235605822,Avenue Hassan II,stop,33.5841251,-7.623075,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,24,T1-S013,13,Les Hôpitaux,2238447184,Les Hôpitaux,stop,33.5800157,-7.6248387,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,25,T1-S012,12,Faculté de Médecine,2235605472,Faculté de Médecine,stop,33.5749271,-7.625824,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,26,T1-S011,11,Abdelmoumen,2235605753,Abdelmoumen,stop,33.5705527,-7.6259823,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,27,T1-S010,10,Bachkou,2235605408,Bachkou,stop,33.5652367,-7.626854,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,28,T1-S009,9,Mekka,2235605474,Mekka,stop,33.5578244,-7.6298311,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,29,T1-S008,8,Gare de l'Oasis,2235605426,Gare Oasis,stop,33.554127,-7.6313118,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,30,T1-S007,7,Panoramique,2235605765,Panoramique,stop,33.5471668,-7.6318846,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,31,T1-S005,5,Zénith,2235605648,Zenith,stop,33.5407714,-7.6428042,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,32,T1-S004,4,Gare de Casa-Sud,2238568797,Gare Casa Sud,stop,33.5419773,-7.650645,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,33,T1-S003,3,Facultés,2235605421,Facultés,stop,33.5458466,-7.6571703,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,34,T1-S002,2,Al Laymoun,6128450133,Al Laymoun,stop,33.5400945,-7.6663597,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,4497427,reverse,35,T1-S001,1,Lissasfa,6128450134,Lissasfa Terminus,stop,33.5350512,-7.6700775,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,0,T1-S001,1,Lissasfa,6128450146,Lissasfa Terminus,stop,33.5350474,-7.6700352,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,1,T1-S002,2,Al Laymoun,6128450147,Al Laymoun,stop,33.5400788,-7.6663378,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,2,T1-S003,3,Facultés,2235605392,Facultés Terminus,stop,33.5458118,-7.6571777,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,3,T1-S004,4,Gare de Casa-Sud,2238568803,Gare Casa Sud,stop,33.5419432,-7.6506577,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,4,T1-S005,5,Zénith,2235605401,Zenith,stop,33.5407369,-7.642815,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,5,T1-S007,7,Panoramique,2235605791,Panoramique,stop,33.547182,-7.6318613,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,6,T1-S008,8,Gare de l'Oasis,2238483722,Gare Oasis,stop,33.5543116,-7.631175,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,7,T1-S009,9,Mekka,2235605835,Mekka,stop,33.557817,-7.6297747,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,8,T1-S010,10,Bachkou,2235605636,Bachkou,stop,33.5652363,-7.6268049,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,9,T1-S011,11,Abdelmoumen,2238483732,Abdelmoumen,stop,33.5705632,-7.6259326,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,10,T1-S012,12,Faculté de Médecine,2238447172,Faculté de Médecine,stop,33.5749154,-7.6257729,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,11,T1-S013,13,Les Hôpitaux,2238447186,Les Hôpitaux,stop,33.5800083,-7.6248083,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,12,T1-S014,14,Avenue Hassan II,2235605651,Avenue Hassan II,stop,33.5841157,-7.6230413,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,13,T1-S015,15,Place Mohammed V,4591181359,Place Mohammed V,stop,33.5896292,-7.6199772,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,14,T1-S016,16,Place des Nations-Unies,2238405596,Place des Nations Unies,stop,33.5951143,-7.6180822,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,15,T1-S017,17,Marché Central,2238405493,Marche Central,stop,33.5945742,-7.6126568,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,16,T1-S018,18,Mohammed Diouri,2238332373,Mohamed Diouri,stop,33.5936875,-7.6077596,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,17,T1-S019,19,La Résistance,2235605416,La Résistance,stop,33.5934485,-7.6031621,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,18,T1-S020,20,Place Al Yassir,2238332192,Place Al Yassir,stop,33.5929091,-7.5969495,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,19,T1-S021,21,Gare de Casa-Voyageurs,2238332160,Casa Voyageurs,stop,33.5903184,-7.5919812,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,20,T1-S022,22,Bahmad,2235605385,Boulevard Bahmad,stop,33.5947641,-7.5864433,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,21,T1-S023,23,Anciens Abattoirs,2238332361,Anciens Abattoirs,stop,33.5909456,-7.5785868,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,22,T1-S024,24,Grande Ceinture,2238332460,Grande Ceinture,stop,33.5903669,-7.5737549,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,23,T1-S025,25,Ali Yata,2238332442,Ali Yata علي يعتة,stop,33.5914241,-7.5699506,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,24,T1-S026,26,Achouhada,2238332082,Chouhada,stop,33.5884957,-7.5677696,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,25,T1-S027,27,Hay Mohammadi,2235605686,Hay Mohammadi,stop,33.585596,-7.5668241,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,26,T1-S028,28,Ibn Tachfine,2238332258,Ibn Tachfine,stop,33.5807938,-7.5634191,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,27,T1-S029,29,Hay Raja,2235605817,Hay Raja,stop,33.576635,-7.5485123,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,28,T1-S030,30,Forces Auxiliaires,2235605840,Forces Auxilliaires,stop,33.5746806,-7.5394614,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,29,T1-S031,31,Okba Ibnou Nafia,2238332466,Okba Ibn Nafii,stop,33.5728584,-7.5325919,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,30,T1-S032,32,Attacharouk,2235605690,Attacharouk,stop,33.5740556,-7.5243104,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,31,T1-S033,33,Hôpital Sidi Moumen,4592227167,Hôpital Sidi Moumen,stop,33.5765485,-7.517723,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,32,,,,4592227165,Centre de Maintenance,stop,33.5795003,-7.5131017,UNRESOLVED_OSM_ONLY,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,33,T1-S034,34,Mohammed Zefzaf,4592227168,Mohamed Zefzaf,stop,33.5823341,-7.508656,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,34,T1-S035,35,Nassim,4592227166,Ennassim,stop,33.5848473,-7.5047111,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T1,6852610,forward,35,T1-S036,36,Sidi Moumen,2235605807,Sidi Moumen Terminus,stop,33.5869421,-7.5014958,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,0,T2-S001,1,Aïn Diab,2508393233,Ain Diab Plage,stop,33.5874191,-7.6808534,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,1,T2-S002,2,Littoral,2235605681,Littoral,stop,33.5809366,-7.674844,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,2,T2-S003,3,Hay Hassani,2235605809,Hay Hassani,stop,33.5765515,-7.6729679,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,3,T2-S004,4,Sidi Abderrahmane,2235605430,Sidi Abderrahmane,stop,33.5719409,-7.6694191,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,4,T2-S005,5,Cité de l'Air,2235605664,Cité de l'Air,stop,33.5681675,-7.6642082,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,5,T2-S006,6,Abdellah Ben Cherif,3484336101,Abdellah Ben Cherif,stop,33.565862,-7.6603124,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,6,T2-S007,7,Place Financière,3484336128,Place Financière,stop,33.5623151,-7.6609173,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,7,T2-S008,8,Anfa Park,3484336164,Anfa Park,stop,33.5597251,-7.6575044,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,8,T2-S009,9,Anfa Clubs,3484336168,Anfa Clubs,stop,33.5612782,-7.6529722,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,9,T2-S010,10,Beauséjour,2238613698,Beauséjour,stop,33.5643196,-7.6478598,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,10,T2-S011,11,Ghandi,2235605781,Ghandi,stop,33.5687753,-7.6446034,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,11,T2-S012,12,Riviera,2238635740,Riviera,stop,33.5709439,-7.6363555,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,12,T2-S013,13,Derb Ghalef,4244309716,Derb Ghalef درب غلف,stop,33.5700369,-7.6316695,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,13,T2-S014,14,Anoual,5599986587,Anoual,stop,33.5694206,-7.624931,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,14,T2-S015,15,L'Hermitage,5599986588,L'Hermitage,stop,33.5691964,-7.6179068,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,15,T2-S016,16,2 Mars,4360005391,2 Mars,stop,33.5690979,-7.6127062,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,16,T2-S017,17,El Fida,5599986590,El Fida,stop,33.5664939,-7.6072591,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,17,T2-S018,18,Place Sraghna,5599986591,Place Sraghna,stop,33.5696125,-7.6021427,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,18,T2-S019,19,Derb Sultan,5599986592,Derb Sultan,stop,33.5721247,-7.5958327,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,19,T2-S020,20,Hay El Farah,5599986593,Hay el Farah,stop,33.5716601,-7.5863452,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,20,T2-S021,21,Derb Milan,5327872136,Derb Milan,stop,33.5719662,-7.5807423,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,21,T2-S022,22,Cimetière Achouhada,5599986595,Cimetière Achouhada,stop,33.5765751,-7.5744115,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,22,T2-S023,23,Hay Adil,5599986596,Hay Adil,stop,33.5792387,-7.5681439,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,23,T2-S024,24,Mdakra,5599986597,Mdakra,stop,33.5811962,-7.5634043,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,24,T2-S025,25,Kissariat Hay Mohammadi,5327872002,Kissariat Hay Mohammadi,stop,33.5870986,-7.5635552,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,25,T2-S026,26,Carrières Centrales,5599986598,Carrières Centrales,stop,33.5927308,-7.564447,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,26,T2-S027,27,Dar Lamane,5599986599,Dar Lamane,stop,33.5937762,-7.557455,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,27,T2-S028,28,Al Wifaq,5599986600,Al Wifaq,stop,33.5957085,-7.5378809,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,28,T2-S029,29,Al Aman,5599986601,Al Aman,stop,33.5991917,-7.5327628,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,29,T2-S030,30,Préfecture d'Aïn Sebaâ,5599986602,Préfecture d'Aïn-Sebaâ,stop,33.6021198,-7.5299302,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,30,T2-S031,31,Gare d'Aïn Sebaâ,5599987244,Gare d'Aïn-Sebaâ,stop,33.6074235,-7.5243059,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,31,T2-S032,32,Abou Dhar Al Ghifari,5327871967,Abou Dhar al-Ghifari,stop,33.6066082,-7.5180446,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,8275661,forward,32,T2-S033,33,Sidi Bernoussi,5599987245,Terminus Sidi Bernoussi,stop,33.6100859,-7.5098188,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,0,T2-S033,33,Sidi Bernoussi,6429440586,Terminus Sidi Bernoussi,stop,33.61012,-7.5098332,AUTO_MATCH_TERMINUS,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,1,T2-S032,32,Abou Dhar Al Ghifari,6429440611,Abou Dhar al-Ghifari,stop,33.6066475,-7.5180698,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,2,T2-S031,31,Gare d'Aïn Sebaâ,6429440066,Gare d'Aïn-Sebaâ,stop,33.6074489,-7.5243419,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,3,T2-S030,30,Préfecture d'Aïn Sebaâ,6429440065,Préfecture d'Aïn-Sebaâ,stop,33.6021047,-7.5299679,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,4,T2-S029,29,Al Aman,6429440694,Al Aman,stop,33.5992189,-7.5327936,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,5,T2-S028,28,Al Wifaq,6429440707,Al Wifaq,stop,33.5957437,-7.5379072,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,6,T2-S027,27,Dar Lamane,6429440745,Dar Lamane,stop,33.5938211,-7.5574672,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,7,T2-S026,26,Carrières Centrales,6429440064,Carrières Centrales,stop,33.592771,-7.5644624,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,8,T2-S025,25,Kissariat Hay Mohammadi,6429440773,Kissariat Hay Mohammadi,stop,33.5870891,-7.5635974,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,9,T2-S024,24,Mdakra,6429440063,Mdakra,stop,33.5812553,-7.5634521,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,10,T2-S023,23,Hay Adil,6429440062,Hay Adil,stop,33.5792851,-7.5681572,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,11,T2-S022,22,Cimetière Achouhada,6429440061,Cimetière Achouhada,stop,33.5766207,-7.5744371,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,12,T2-S021,21,Derb Milan,6429440854,Derb Milan,stop,33.5719967,-7.5807193,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,13,T2-S020,20,Hay El Farah,6429440060,Hay el Farah,stop,33.5717093,-7.5863724,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,14,T2-S019,19,Derb Sultan,6429440059,Derb Sultan,stop,33.5721699,-7.5958496,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,15,T2-S018,18,Place Sraghna,6429440058,Place Sraghna,stop,33.5696546,-7.6021823,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,16,T2-S017,17,El Fida,6429440057,El Fida,stop,33.5665224,-7.6072879,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,17,T2-S016,16,2 Mars,6429440986,2 Mars,stop,33.5691439,-7.6126952,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,18,T2-S015,15,L'Hermitage,6429441007,L'Hermitage,stop,33.5692378,-7.6179041,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,19,T2-S014,14,Anoual,6429441024,Anoual,stop,33.5694635,-7.6249261,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,20,T2-S013,13,Derb Ghalef,4244309717,Derb Ghalef درب غلف,stop,33.5700683,-7.6316641,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,21,T2-S012,12,Riviera,2238635742,Riviera,stop,33.5709706,-7.6363524,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,22,T2-S011,11,Ghandi,2235605816,Ghandi,stop,33.5687969,-7.6446346,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,23,T2-S010,10,Beauséjour,2238613690,Beauséjour,stop,33.5643393,-7.6479197,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,24,T2-S009,9,Anfa Clubs,3484336121,Anfa Clubs,stop,33.5612793,-7.6530017,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,25,T2-S008,8,Anfa Park,3484336159,Anfa Park,stop,33.5597662,-7.6574725,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,26,T2-S007,7,Place Financière,3484336170,Place Financière,stop,33.5623005,-7.6608736,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,27,T2-S006,6,Abdellah Ben Cherif,3484336100,Abdellah Ben Cherif,stop,33.5658832,-7.6602935,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,28,T2-S005,5,Cité de l'Air,2235605477,Cité de l'Air,stop,33.5682234,-7.6641842,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,29,T2-S004,4,Sidi Abderrahmane,2235605418,Sidi Abderrahmane,stop,33.5719563,-7.6693821,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,30,T2-S003,3,Hay Hassani,2235605660,Hay Hassani,stop,33.5765668,-7.6729263,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,31,T2-S002,2,Littoral,2235605581,Littoral,stop,33.5809428,-7.6748004,AUTO_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.
+T2,9518676,reverse,32,T2-S001,1,Aïn Diab,2235605828,Ain Diab Plage,stop,33.5874318,-7.6808073,CONFIRMED_MATCH,Objet OSM conservé individuellement; platform/stop_position non fusionnés.

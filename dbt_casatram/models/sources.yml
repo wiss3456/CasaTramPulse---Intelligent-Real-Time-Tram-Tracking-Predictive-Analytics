@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: bronze
+    schema: gps_bronze
+    tables:
+      - name: raw_positions
+  - name: tram
+    schema: tram
+    tables:
+      - name: stations
+      - name: simulation_runs

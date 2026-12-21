@@ -1,0 +1,14 @@
+name: 'casatram_gps'
+version: '1.0.0'
+config-version: 2
+profile: 'casatram_gps'
+model-paths: ['models']
+test-paths: ['tests']
+models:
+  casatram_gps:
+    silver:
+      +schema: gps_silver
+      +materialized: table
+    gold:
+      +schema: gps_gold
+      +materialized: table

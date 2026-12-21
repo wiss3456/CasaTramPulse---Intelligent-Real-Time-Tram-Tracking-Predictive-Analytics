@@ -1,0 +1,78 @@
+{
+  "source_file": "data/bronze/osm/osm_casablanca_tram.json",
+  "osm_timestamp_osm_base": "2026-11-10T16:35:22Z",
+  "tables": {
+    "osm_nodes": {
+      "rows": 218,
+      "columns": [
+        "osm_node_id",
+        "latitude",
+        "longitude",
+        "name",
+        "ref",
+        "railway",
+        "public_transport",
+        "tags_json"
+      ]
+    },
+    "osm_routes": {
+      "rows": 8,
+      "columns": [
+        "osm_relation_id",
+        "line_id",
+        "route_name_osm",
+        "route_type",
+        "from_name_osm",
+        "to_name_osm",
+        "network",
+        "operator",
+        "colour",
+        "tags_json"
+      ]
+    },
+    "osm_line_stops": {
+      "rows": 214,
+      "columns": [
+        "osm_relation_id",
+        "line_id",
+        "osm_member_sequence",
+        "stop_sequence_extracted",
+        "osm_node_id",
+        "member_role",
+        "station_name_osm",
+        "station_ref_osm",
+        "latitude",
+        "longitude"
+      ]
+    },
+    "osm_route_geometry": {
+      "rows": 3590,
+      "columns": [
+        "osm_relation_id",
+        "line_id",
+        "osm_member_sequence",
+        "osm_way_id",
+        "point_sequence",
+        "latitude",
+        "longitude"
+      ]
+    }
+  },
+  "counts": {
+    "input_elements": 226,
+    "nodes": 218,
+    "relations": 8,
+    "line_stops": 214,
+    "route_geometry_points": 3590,
+    "unresolved_members_or_points": 0,
+    "element_types": {
+      "node": 218,
+      "relation": 8
+    }
+  },
+  "interpretation": {
+    "stop_sequence_extracted": "ordre des membres stop dans la relation OSM; pas un ordre officiel validé",
+    "station_names": "noms OSM conservés; aucune correction ni comparaison officielle effectuée",
+    "geometry": "points des ways intégrés aux membres des relations; ne garantit pas une topologie de réseau routable"
+  }
+}

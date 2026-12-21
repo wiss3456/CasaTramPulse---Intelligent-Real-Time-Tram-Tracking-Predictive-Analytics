@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: live_bronze
+    description: Evenements GPS live incrementaux issus de Kafka -> PostGIS.
+    schema: gps_bronze
+    tables:
+      - name: live_positions
+      - name: live_rejections
+
+  - name: tram_live
+    description: Parcours Gold de reference deja charges dans PostGIS.
+    schema: tram
+    tables:
+      - name: routes

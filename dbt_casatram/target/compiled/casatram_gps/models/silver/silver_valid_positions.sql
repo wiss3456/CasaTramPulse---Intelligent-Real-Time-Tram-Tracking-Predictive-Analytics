@@ -1,0 +1,1 @@
+SELECT * FROM "casatram"."gps_silver"."silver_positions" WHERE quality_status='VALID'

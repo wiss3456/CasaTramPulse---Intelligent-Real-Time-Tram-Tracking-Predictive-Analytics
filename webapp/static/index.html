@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CasaTram AI · Suivi GPS simulé</title>
+  <link href="/static/vendor/maplibre-gl.css" rel="stylesheet" />
+  <link href="/static/style.css" rel="stylesheet" />
+  <script defer src="/static/vendor/maplibre-gl.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <header>
+        <div class="logo">◉ CasaTram <b>AI</b></div>
+        <div class="small">Suivi de rames <strong>SIMULÉES</strong> · Réseau OSM Casablanca</div>
+      </header>
+      <section class="stat-row">
+        <div class="stat"><strong id="vehicle-count">—</strong><span>rames</span></div>
+        <div class="stat"><strong>4</strong><span>lignes</span></div>
+        <div class="stat"><strong>5 s</strong><span>rafraîchissement</span></div>
+      </section>
+      <label class="field-label" for="line-filter">Ligne affichée</label>
+      <select id="line-filter">
+        <option value="ALL">Toutes les lignes</option>
+        <option value="T1">T1</option>
+        <option value="T2">T2</option>
+        <option value="T3">T3</option>
+        <option value="T4">T4</option>
+      </select>
+      <div class="section-title">Rames suivies</div>
+      <div id="vehicle-list" class="vehicle-list"><p class="small">Chargement des positions…</p></div>
+      <section class="details" aria-live="polite">
+        <div class="section-title">Détails de la rame</div>
+        <div id="details-body" class="small">Sélectionnez une rame sur la carte ou dans la liste.</div>
+      </section>
+      <footer>
+        <span id="connection-status">Connexion aux données…</span>
+        <span>GPS virtuel · ETA IA à venir</span>
+      </footer>
+    </aside>
+    <main>
+      <div id="map" role="application" aria-label="Carte du réseau de tramway et rames simulées"></div>
+      <div class="map-label">CASATR​AM AI · SIMULATION GPS · Aucune donnée officielle de flotte</div>
+      <div class="map-legend"><b>Réseau</b><span class="t1">● T1</span><span class="t2">● T2</span><span class="t3">● T3</span><span class="t4">● T4</span></div>
+    </main>
+  </div>
+</body>
+</html>

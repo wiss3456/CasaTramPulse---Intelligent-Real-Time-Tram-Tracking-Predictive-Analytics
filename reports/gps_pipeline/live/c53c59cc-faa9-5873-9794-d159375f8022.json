@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "rows": 5649,
+  "results": [
+    {
+      "rule": "ExpectColumnValuesToNotBeNull",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToNotBeNull",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToNotBeNull",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToBeBetween",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToBeBetween",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToBeBetween",
+      "success": true,
+      "unexpected_count": 0
+    },
+    {
+      "rule": "ExpectColumnValuesToBeInSet",
+      "success": true,
+      "unexpected_count": 0
+    }
+  ],
+  "batch_id": "c53c59cc-faa9-5873-9794-d159375f8022",
+  "rejected_by_consumer": 0,
+  "note": "GX valide le contrat ; les controles de rail, vitesse calculee et ordre temporel sont effectues par dbt Silver."
+}

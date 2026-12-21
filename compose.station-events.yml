@@ -1,0 +1,26 @@
+# Extension additive : lancer avec compose.postgis.yml + compose.streaming.yml.
+# Ne recrée pas de broker, ni de base, et garde le consumer GPS existant.
+services:
+  station-consumer:
+    image: casatram/streaming:1.0
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgis:
+        condition: service_healthy
+    environment:
+      PYTHONUNBUFFERED: '1'
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_STATION_TOPIC: gps.station.events
+      KAFKA_STATION_GROUP: casatram-stations-v1
+      DB_HOST: postgis
+      DB_PORT: '5432'
+      DB_NAME: ${POSTGRES_DB:-casatram}
+      DB_USER: ${POSTGRES_USER:-casatram}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+    volumes:
+      - ./src/streaming:/app/src/streaming:ro
+      - ./db/005_live_progress_stations.sql:/app/db/005_live_progress_stations.sql:ro
+    working_dir: /app
+    command: ['python','-m','src.streaming.station_consumer']

@@ -1,0 +1,23 @@
+version: 2
+models:
+  - name: silver_positions
+    description: Chaque ligne brute est conservée avec un statut qualité.
+    columns:
+      - name: observation_key
+        data_tests: [not_null, unique]
+      - name: quality_status
+        data_tests:
+          - accepted_values:
+              values: ['VALID','MISSING_ID','INVALID_TIMESTAMP','INVALID_COORDINATES','INVALID_SPEED','INVALID_DISTANCE','INVALID_SOURCE','DUPLICATE']
+  - name: silver_valid_positions
+    columns:
+      - name: observation_key
+        data_tests: [not_null, unique]
+  - name: gold_gps_enriched
+    columns:
+      - name: trip_id
+        data_tests: [not_null]
+  - name: gold_trip_metrics
+    columns:
+      - name: trip_id
+        data_tests: [not_null]

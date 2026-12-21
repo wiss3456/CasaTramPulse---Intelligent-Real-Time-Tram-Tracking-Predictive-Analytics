@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "source": "simulated",
+  "weather_scenario": "clear",
+  "unique_vehicles": 8,
+  "trips": 44,
+  "completed_trips": 44,
+  "gps_positions": 11224,
+  "station_events": 2080,
+  "turnarounds": 36,
+  "incidents": 6,
+  "seed": 55,
+  "service_start_utc": "2026-11-29T08:00:00+00:00",
+  "last_departure_before_utc": "2026-11-29T12:00:00+00:00",
+  "note": "OSM Gold; simulation fictive, pas de donnees officielles."
+}

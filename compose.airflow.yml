@@ -1,0 +1,59 @@
+# Toujours combiner avec compose.postgis.yml : les deux services partagent le réseau Compose.
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.airflow
+    image: casatram/airflow-gps:3.1.8
+    restart: unless-stopped
+    depends_on:
+      postgis:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8085:8080"
+    environment:
+      AIRFLOW_HOME: /opt/airflow
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      PYTHONUNBUFFERED: "1"
+      DBT_HOST: postgis
+      DBT_PORT: "5432"
+      DBT_DB: ${POSTGRES_DB:-casatram}
+      DBT_USER: ${POSTGRES_USER:-casatram}
+      DBT_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+    volumes:
+      # Accès au code, aux modèles et aux rapports du projet.
+      - ./:/opt/casatram
+      # La référence de simulation reste en lecture seule : protection des originaux.
+      - ./data/simulated/reference:/opt/casatram/data/simulated/reference:ro
+      # Les fichiers DAG sont lus depuis le projet ; Airflow n'a pas à les modifier.
+      - ./dags:/opt/airflow/dags:ro
+      # Base de métadonnées et logs propres à Airflow (pas la base métier).
+      - casatram_airflow_home:/opt/airflow
+    working_dir: /opt/casatram
+    command: ["bash", "-lc", "airflow standalone"]
+
+  dbt-docs:
+    profiles: ["docs"]
+    image: casatram/airflow-gps:3.1.8
+    depends_on:
+      postgis:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8082:8080"
+    environment:
+      DBT_HOST: postgis
+      DBT_PORT: "5432"
+      DBT_DB: ${POSTGRES_DB:-casatram}
+      DBT_USER: ${POSTGRES_USER:-casatram}
+      DBT_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+    volumes:
+      - ./:/opt/casatram
+    working_dir: /opt/casatram
+    command:
+      - bash
+      - -lc
+      - "dbt docs generate --project-dir dbt_casatram --profiles-dir dbt_profiles && dbt docs serve --project-dir dbt_casatram --profiles-dir dbt_profiles --host 0.0.0.0 --port 8080"
+
+volumes:
+  casatram_airflow_home:

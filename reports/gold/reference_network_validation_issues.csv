@@ -1,0 +1,5 @@
+﻿issue_id,severity,category,line_id,station_name,osm_relation_id,osm_object_id,description,observed_value
+NET-0001,Medium,station_osm_link_missing,T1,Technopark,,T1-S006,Aucun lien OSM déterministe ni coordonnée OSM n'est disponible pour cette occurrence de station.,
+NET-0002,Medium,station_osm_link_missing,T3,Idriss El Allam,,T3-S017,Aucun lien OSM déterministe ni coordonnée OSM n'est disponible pour cette occurrence de station.,
+NET-0003,Medium,station_osm_link_missing,T4,Idriss El Harti,,T4-S013,Aucun lien OSM déterministe ni coordonnée OSM n'est disponible pour cette occurrence de station.,
+NET-0004,Medium,station_osm_link_missing,T4,Zone Industrielle,,T4-S018,Aucun lien OSM déterministe ni coordonnée OSM n'est disponible pour cette occurrence de station.,

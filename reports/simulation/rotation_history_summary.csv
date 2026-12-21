@@ -1,0 +1,2 @@
+date,source,weather_scenario,unique_vehicles,trips,completed_trips,gps_positions,station_events,turnarounds,incidents,seed,service_start_utc,last_departure_before_utc,note
+2026-11-16,simulated,clear,8,32,32,8350,1524,24,7,42,2026-11-16T08:00:00+00:00,2026-11-16T11:00:00+00:00,"OSM Gold; simulation fictive, pas de donnees officielles."

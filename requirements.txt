@@ -3,3 +3,14 @@ pandas
 geopandas
 shapely
 pyarrow
+beautifulsoup4
+duckdb
+pytz
+pyproj
+folium
+pytest
+psycopg[binary]>=3.2,<4
+great_expectations>=1.0,<2
+dbt-core>=1.8,<2
+dbt-postgres>=1.8,<2
+confluent-kafka>=2.6,<3

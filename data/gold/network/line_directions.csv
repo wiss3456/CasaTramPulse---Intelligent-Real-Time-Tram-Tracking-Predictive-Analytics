@@ -1,0 +1,9 @@
+﻿line_id,osm_relation_id,direction,from_name_osm,to_name_osm,route_name_osm,route_type,direction_status
+T3,18086821,forward,Gare de Casa-Port,Hay El Wahda,T3: Gare de Casa-Port>Hay El Wahda,tram,inferred_from_termini
+T3,18086822,reverse,Hay El Wahda,Gare de Casa-Port,T3: Hay El Wahda>Gare de Casa-Port,tram,inferred_from_termini
+T4,18086823,reverse,Mohammed Erradi,Parc de la Ligue Arabe,T4: Mohammed Erradi- Parc de la Ligue Arabe,tram,inferred_from_termini
+T4,18086824,forward,Parc de la Ligue Arabe,Mohammed Erradi,T4: Parc de la Ligue Arabe-Mohammed Erradi,tram,inferred_from_termini
+T1,4497427,reverse,Sidi Moumen,Lissasfa Terminus,T1: Sidi Moumen > Lissasfa,tram,inferred_from_termini
+T1,6852610,forward,Lissasfa Terminus,Sidi Moumen,T1: Lissasfa > Sidi Moumen,tram,inferred_from_termini
+T2,8275661,forward,Aïn Diab,Sidi Bernoussi,Tram 2: Aïn Diab > Sidi Bernoussi,tram,inferred_from_termini
+T2,9518676,reverse,Sidi Bernoussi,Aïn Diab,Tram 2: Sidi Bernoussi > Aïn Diab,tram,inferred_from_termini

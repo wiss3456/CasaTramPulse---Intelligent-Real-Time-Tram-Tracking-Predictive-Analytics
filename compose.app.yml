@@ -1,0 +1,24 @@
+# Compose additionnel. A utiliser avec compose.postgis.yml.
+# Aucun changement aux conteneurs streaming, Airflow ou aux tables existantes.
+services:
+  casatram-web:
+    build:
+      context: ./webapp
+      dockerfile: Dockerfile
+    image: casatram/webapp:1.0
+    restart: unless-stopped
+    depends_on:
+      postgis:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8090:8000"
+    volumes:
+      - ./data/gold/network/reference_stations.csv:/app/webapp/data/reference_stations.csv:ro
+    environment:
+      STATION_NAMES_CSV: /app/webapp/data/reference_stations.csv
+      DB_HOST: postgis
+      DB_PORT: "5432"
+      DB_NAME: ${POSTGRES_DB:-casatram}
+      DB_USER: ${POSTGRES_USER:-casatram}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+      GPS_STALE_SECONDS: "20"

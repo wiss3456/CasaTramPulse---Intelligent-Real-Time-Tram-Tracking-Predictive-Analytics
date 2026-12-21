@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: live_silver_positions
+    description: Positions Kafka historisees, statut qualite et coherences temporelles / geographiques.
+    columns:
+      - name: event_id
+        data_tests:
+          - not_null
+          - unique
+      - name: quality_status
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['VALID','INVALID_SOURCE','INVALID_LINE','UNKNOWN_ROUTE','NON_MONOTONIC_TIME','IMPOSSIBLE_JUMP','OFF_TRACK']
+  - name: live_silver_valid_positions
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+  - name: live_gold_vehicle_latest
+    columns:
+      - name: vehicle_id
+        data_tests: [not_null, unique]

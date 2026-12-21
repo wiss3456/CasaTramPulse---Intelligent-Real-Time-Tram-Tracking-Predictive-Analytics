@@ -1,0 +1,86 @@
+services:
+  kafka:
+    image: apache/kafka:4.1.2
+    hostname: kafka
+    restart: unless-stopped
+    environment:
+      KAFKA_NODE_ID: '1'
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: '1'
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: '1'
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: '1'
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: '0'
+      KAFKA_NUM_PARTITIONS: '3'
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: 'false'
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      CLUSTER_ID: 4L6g3nShT-eMCtK--X86sw
+    volumes:
+      - casatram_kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: ['CMD-SHELL', '/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1']
+      interval: 10s
+      timeout: 8s
+      retries: 20
+      start_period: 30s
+
+  gps-producer:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.streaming
+    image: casatram/streaming:1.0
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+    environment:
+      PYTHONUNBUFFERED: '1'
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC: gps.positions.raw
+      GOLD_DIR: /app/data/gold/simulation_network
+      GPS_INTERVAL_SECONDS: '5'
+      GPS_NOISE_METERS: '3'
+      SIM_SPEED_FACTOR: '1'
+      STREAM_SEED: '42'
+      STREAM_MAX_TICKS: '0'
+    volumes:
+      - ./src/streaming:/app/src/streaming:ro
+      - ./tests:/app/tests:ro
+      - ./data/gold/simulation_network:/app/data/gold/simulation_network:ro
+    working_dir: /app
+    command: ['python', '-m', 'src.streaming.producer']
+
+  gps-consumer:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.streaming    
+    image: casatram/streaming:1.0
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgis:
+        condition: service_healthy
+    environment:
+      PYTHONUNBUFFERED: '1'
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC: gps.positions.raw
+      KAFKA_GROUP_ID: casatram-postgis-v1
+      DB_HOST: postgis
+      DB_PORT: '5432'
+      DB_NAME: ${POSTGRES_DB:-casatram}
+      DB_USER: ${POSTGRES_USER:-casatram}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+    volumes:
+      - ./src/streaming:/app/src/streaming:ro
+      - ./db/003_streaming.sql:/app/db/003_streaming.sql:ro
+    working_dir: /app
+    command: ['python', '-m', 'src.streaming.consumer']
+
+volumes:
+  casatram_kafka_data:

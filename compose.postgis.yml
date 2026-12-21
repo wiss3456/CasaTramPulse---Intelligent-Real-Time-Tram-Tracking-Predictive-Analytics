@@ -1,0 +1,20 @@
+services:
+  postgis:
+    image: postgis/postgis:17-3.7
+    container_name: casatram-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-casatram}
+      POSTGRES_USER: ${POSTGRES_USER:-casatram}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD dans .env}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - casatram_postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+volumes:
+  casatram_postgis_data:

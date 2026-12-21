@@ -1,0 +1,22 @@
+{
+  "source": "simulated",
+  "lines": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "directions": 8,
+  "unique_vehicles": 16,
+  "trips": 132,
+  "completed_trips": 132,
+  "incomplete_trips": 0,
+  "turnarounds": 116,
+  "gps_positions": 32511,
+  "station_events": 6232,
+  "incidents": 17,
+  "service_start_utc": "2026-11-16T08:00:00+00:00",
+  "last_departure_before_utc": "2026-11-16T14:00:00+00:00",
+  "seed": 42,
+  "note": "Reseau OSM Gold, horaires et vitesses fictifs. Rotation sans liaison GPS inventee entre terminus."
+}

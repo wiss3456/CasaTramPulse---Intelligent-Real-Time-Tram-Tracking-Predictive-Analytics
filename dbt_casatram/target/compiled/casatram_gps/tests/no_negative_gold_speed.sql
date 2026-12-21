@@ -1,0 +1,1 @@
+SELECT * FROM "casatram"."gps_gold"."gold_gps_enriched" WHERE speed_kmh < 0

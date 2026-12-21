@@ -1,0 +1,15 @@
+{
+  "project": "CasaTram AI",
+  "layer": "Bronze",
+  "manifest_version": 1,
+  "source_name": "CasaBlancaTram lines page",
+  "publisher_status": "independent_secondary_reference; not the operator",
+  "source_url": "https://casablancatram.com/lignes/",
+  "retrieved_at_utc": "2026-11-11T15:37:30.606288+00:00",
+  "bronze_path": "data/bronze/web/casablancatram_lignes.html",
+  "sha256": "d7bb329a12f5b000704cae954cf6cf86e2b85d4c625a542869f975e26dbe57e0",
+  "size_bytes": 288570,
+  "ingest_status": "INGESTED",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,24 @@
+{
+  "project": "CasaTram AI",
+  "layer": "Bronze",
+  "manifest_version": 1,
+  "ingested_at_utc": "2026-11-12T13:02:47.059870+00:00",
+  "osm_metadata": {
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "timestamp_osm_base": "2026-11-10T16:35:22Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "sources": [
+    {
+      "source_name": "OpenStreetMap / Overpass API",
+      "format": "JSON",
+      "source_path": "data/raw/osm_casablanca_tram.json",
+      "bronze_path": "data/bronze/osm/osm_casablanca_tram.json",
+      "source_url": "https://www.openstreetmap.org/",
+      "status": "ALREADY_IDENTICAL",
+      "sha256": "b358308bc9be5fdd3ce6e2c8331bef9f3850c87d1d0020c413afea8ff23d73de",
+      "size_bytes": 493272
+    }
+  ],
+  "errors": []
+}

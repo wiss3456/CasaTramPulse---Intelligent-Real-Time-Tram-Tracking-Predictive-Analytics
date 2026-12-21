@@ -1,0 +1,1 @@
+incident_id,vehicle_id,line_id,osm_relation_id,incident_type,start_time,end_time,distance_along_m,source

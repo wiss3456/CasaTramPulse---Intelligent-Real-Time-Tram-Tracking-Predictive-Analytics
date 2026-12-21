@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "rows": 0,
+  "results": [],
+  "message": "Aucune nouvelle position dans cette execution",
+  "batch_id": "04ea67fd-7dc4-59fe-8720-ec7cec462c7e",
+  "rejected_by_consumer": 0,
+  "note": "GX valide le contrat ; les controles de rail, vitesse calculee et ordre temporel sont effectues par dbt Silver."
+}
