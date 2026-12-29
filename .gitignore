@@ -1,3 +1,6 @@
+# =====================================================
+# CasaTram Pulse - Data Engineering & Machine Learning
+# =====================================================
 # Secrets
 .env
 .env.*
@@ -18,3 +21,63 @@ __pycache__/
 
 # Anciennes copies de sauvegarde
 sauvegarde_avant_etape10/
+# Donnees ETA generees
+/data/eta/
+
+# Modeles Machine Learning
+/models/
+*.joblib
+*.pkl
+*.pickle
+
+# Rapports ETA generes
+/reports/eta/
+
+# Rapports GPS generes automatiquement
+/reports/gps_pipeline/live/
+
+# Sauvegardes locales
+*.bak
+*.tmp
+*.backup
+
+# Fichiers temporaires Python
+*.pyo
+*.pyd
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Airflow
+/logs/
+/airflow/logs/
+airflow.db
+airflow-webserver.pid
+
+# dbt
+dbt_packages/
+target/
+
+# Bases de donnees locales
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# Configuration locale IDE
+.vscode/
+.idea/
+
+# Systeme
+.DS_Store
+Thumbs.db
+
+# Archives locales
+*.zip
+*.7z
+*.rar
+
+# Cles privees et certificats
+*.key
+*.pem
