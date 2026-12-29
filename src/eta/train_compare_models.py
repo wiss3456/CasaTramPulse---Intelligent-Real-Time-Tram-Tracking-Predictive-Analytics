@@ -311,22 +311,7 @@ def main() -> None:
         p.error(
             "Impossible d'utiliser le tag v1 avec les features V2."
         )
-        args.input = (Path('data/eta/eta_reference_28j_v1_features_v2.parquet')
-                      if args.features_v2 else Path('data/eta/eta_reference_28j_v1_full.parquet'))
-    if not args.input.is_file():
-        p.error(f'Dataset introuvable : {args.input} ; exécuter build_dataset.py --full.')
-        suffix = args.output_tag or (
-        'v2' if args.features_v2 else 'v1'
-    )
 
-    if not re.fullmatch(r'[A-Za-z0-9_-]+', suffix):
-        p.error(
-            "Le tag doit contenir uniquement des lettres, "
-            "des chiffres, des tirets ou des underscores."
-        )
-
-    if args.features_v2 and suffix.lower() == 'v1':
-        p.error("Impossible d'utiliser le tag v1 avec les features V2.")
     outs = [
         Path(f'models/eta/eta_best_multimodel_{suffix}.joblib'),
         Path(f'reports/eta/eta_models_comparison_{suffix}.csv'),

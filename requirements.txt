@@ -4,8 +4,6 @@ geopandas
 shapely
 pyarrow
 beautifulsoup4
-numpy
-joblib
 duckdb
 pytz
 pyproj
