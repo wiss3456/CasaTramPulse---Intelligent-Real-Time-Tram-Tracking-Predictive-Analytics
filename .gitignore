@@ -1,7 +1,26 @@
 # =====================================================
 # CasaTram Pulse - Data Engineering & Machine Learning
 # =====================================================
+# Secrets
+.env
+.env.*
+!.env.example
 
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Anciennes copies de sauvegarde
+sauvegarde_avant_etape10/
 # Donnees ETA generees
 /data/eta/
 
