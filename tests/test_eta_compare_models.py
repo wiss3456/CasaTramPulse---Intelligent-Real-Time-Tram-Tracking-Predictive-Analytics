@@ -70,3 +70,63 @@ def test_label_integrity_checked():
     df.loc[0, 'eta_seconds'] = 1.0
     with pytest.raises(ValueError, match='Incohérence'):
         module.prepare(df)
+def test_eta_temporal_features_microseconds():
+    """
+    Vérifie les calculs temporels avec des timestamps
+    stockés en microsecondes.
+    """
+    from src.eta.build_dataset import enrich
+
+    timestamps = pd.date_range(
+        start="2026-11-16 08:00:00",
+        periods=6,
+        freq="10s",
+        tz="UTC"
+    ).as_unit("us")
+
+    df = pd.DataFrame({
+        "run_id": ["test_run"] * 6,
+        "trip_id": ["trip_001"] * 6,
+        "vehicle_id": ["T1-V001"] * 6,
+        "line_id": ["T1"] * 6,
+        "session_id": ["session_001"] * 6,
+        "osm_relation_id": ["4497427"] * 6,
+        "next_osm_node_id": ["2235605654"] * 6,
+        "observed_at": timestamps,
+        "speed_kmh": [0, 28.8, 0, 0, 0, 0],
+        "distance_along_m": [100, 140, 180, 180, 180, 180],
+        "eta_seconds": [100, 90, 80, 70, 60, 50],
+        "arrival_at": [
+            timestamps[0] + pd.Timedelta(seconds=100)
+        ] * 6
+    })
+
+    gold = pd.DataFrame({
+        "osm_relation_id": ["4497427"],
+        "osm_node_id": ["2235605654"],
+        "projected_distance_m": [500.0],
+        "validation_status": ["VALID"]
+    })
+
+    result, report = enrich(df, gold)
+
+    # Conservation des observations
+    assert len(result) == 6
+
+    # Accélération de 0 à 28.8 km/h en 10 secondes
+    assert result.loc[1, "acceleration_mps2"] == pytest.approx(0.8)
+
+    # Décélération de 28.8 à 0 km/h
+    assert result.loc[2, "acceleration_mps2"] == pytest.approx(-0.8)
+
+    # Durée d'arrêt entre la seconde 20 et la seconde 50
+    assert result.loc[5, "stop_duration_s"] == pytest.approx(30.0)
+
+    # Fenêtre temporelle glissante de 30 secondes
+    assert result.loc[5, "speed_mean_30s"] == pytest.approx(0.0)
+
+    # Distance restante
+    assert result.loc[0, "remaining_distance_m"] == pytest.approx(400.0)
+
+    # Couverture géographique
+    assert report["remaining_distance_coverage_pct"] == 100.0

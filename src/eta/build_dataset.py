@@ -200,7 +200,12 @@ def enrich(df: pd.DataFrame, gold: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
         idx = np.asarray(idx, dtype=int)
         if len(idx) == 0:
             continue
-        t = data.loc[idx, 'observed_at'].astype('int64').to_numpy()
+
+        t = (
+            data.loc[idx, 'observed_at']
+            .to_numpy(dtype='datetime64[ns]')
+            .astype('int64')
+        )
         v = data.loc[idx, 'speed_kmh'].to_numpy(dtype=float)
         valid = np.isfinite(v)
         v_clean = np.where(valid, v, 0.0)
