@@ -5,7 +5,7 @@ Le modèle est sélectionné UNIQUEMENT par la MAE de validation.
 Le test final est conservé pour la comparaison, jamais pour l'ajustement.
 """
 from __future__ import annotations
-
+import re
 import argparse
 import json
 import math
@@ -250,7 +250,11 @@ def run_comparison(df: pd.DataFrame, *, max_train_rows: int = 40000) -> dict:
             'La baseline et les algorithmes apprennent uniquement sur train_fit.',
             'Le modèle est choisi via validation. Le test ne sert pas à ajuster ses hyperparamètres.',
             'arrival_at et eta_seconds ne sont pas des caractéristiques X.',
-            'La distance restante aux stations sera ajoutée dans un enrichissement ultérieur.',
+            (
+            'Distance restante et variables temporelles incluses.'
+            if 'remaining_distance_m' in FEATURES
+            else 'Variables du modèle V1 sans enrichissement temporel.'
+        ),
             'Les performances sont évaluées sur du GPS simulé, pas sur de vrais tramways.',
         ],
     }
@@ -265,6 +269,12 @@ def main() -> None:
     p.add_argument('--max-train-rows', type=int, default=40000,
                    help='Limite de lignes pour entraînement commun (0 = toutes, défaut 40000)')
     p.add_argument('--overwrite', action='store_true', help='Autoriser le remplacement des sorties du benchmark')
+    p.add_argument(
+        '--output-tag',
+        type=str,
+        default=None,
+        help='Version des fichiers de sortie, exemple : v2_corrige'
+    )
     args = p.parse_args()
     # Réutilise les mêmes fonctions d'entraînement ; V1 reste disponible sans --features-v2.
     if args.features_v2:
@@ -273,11 +283,50 @@ def main() -> None:
         FEATURES = NUMERIC + CATEGORICAL
         REQUIRED = set(FEATURES) | {'run_id', 'trip_id', 'observed_at', 'arrival_at', 'eta_seconds'}
     if args.input is None:
+        args.input = (
+            Path('data/eta/eta_reference_28j_v1_features_v2.parquet')
+            if args.features_v2
+            else Path('data/eta/eta_reference_28j_v1_full.parquet')
+        )
+
+    if not args.input.is_file():
+        p.error(
+            f'Dataset introuvable : {args.input}'
+        )
+
+    # Definition de la version des fichiers de sortie
+    suffix = args.output_tag or (
+        'v2' if args.features_v2 else 'v1'
+    )
+
+    # Validation du nom de version
+    if not re.fullmatch(r'[A-Za-z0-9_-]+', suffix):
+        p.error(
+            "Le tag doit contenir uniquement des lettres, "
+            "des chiffres, des tirets ou des underscores."
+        )
+
+    # Protection du modele V1
+    if args.features_v2 and suffix.lower() == 'v1':
+        p.error(
+            "Impossible d'utiliser le tag v1 avec les features V2."
+        )
         args.input = (Path('data/eta/eta_reference_28j_v1_features_v2.parquet')
                       if args.features_v2 else Path('data/eta/eta_reference_28j_v1_full.parquet'))
     if not args.input.is_file():
         p.error(f'Dataset introuvable : {args.input} ; exécuter build_dataset.py --full.')
-    suffix = 'v2' if args.features_v2 else 'v1'
+        suffix = args.output_tag or (
+        'v2' if args.features_v2 else 'v1'
+    )
+
+    if not re.fullmatch(r'[A-Za-z0-9_-]+', suffix):
+        p.error(
+            "Le tag doit contenir uniquement des lettres, "
+            "des chiffres, des tirets ou des underscores."
+        )
+
+    if args.features_v2 and suffix.lower() == 'v1':
+        p.error("Impossible d'utiliser le tag v1 avec les features V2.")
     outs = [
         Path(f'models/eta/eta_best_multimodel_{suffix}.joblib'),
         Path(f'reports/eta/eta_models_comparison_{suffix}.csv'),
@@ -290,6 +339,13 @@ def main() -> None:
     print('Lecture du dataset ETA (aucune écriture en base) :', args.input, flush=True)
     df = pd.read_parquet(args.input)
     results = run_comparison(df, max_train_rows=args.max_train_rows)
+    results['report']['model_version'] = suffix
+
+    results['report']['input_dataset'] = str(args.input)
+
+    results['report']['feature_set'] = (
+        'V2' if args.features_v2 else 'V1'
+    )
     if args.features_v2:
         results['report']['notes'].append(
             'Attention : le test V1 a déjà été consulté ; les métriques V2 sur ce même test sont exploratoires. '
